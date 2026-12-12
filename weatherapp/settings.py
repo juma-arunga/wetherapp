@@ -21,7 +21,7 @@ from django.core.exceptions import ImproperlyConfigured
 BASE_DIR = Path(__file__).resolve().parent.parent
 #load environment
 load_dotenv(BASE_DIR / ".env")
-API_KEY = os.environ['API_KEY']
+API_KEY = os.environ['OPENWEATHERAPI_KEY']
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
