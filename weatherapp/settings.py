@@ -86,9 +86,8 @@ WSGI_APPLICATION = 'weatherapp.wsgi.application'
 
 DATABASES = {
     'default': dj_database_url.config(
-        env="DATABASE_URL",
-        conn_max_age=600,
-        ssl_require=not DEBUG,
+        default=f"sqlite:///{BASE_DIR / 'db.sqlite3'}"
+
     )
 }
 
